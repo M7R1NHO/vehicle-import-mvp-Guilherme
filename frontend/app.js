@@ -188,7 +188,9 @@ if (costValues.some(value => value < 0 || Number.isNaN(value))) {
             formatCurrency(data.opportunity.potential_margin);
 
         document.getElementById("margin-percentage").textContent =
-            `${data.opportunity.margin_percentage}%`;
+            data.market.comparable_count > 0
+            ? `${data.opportunity.margin_percentage}%`
+            : "N/A";
 
         // =========================
         // COST BREAKDOWN
