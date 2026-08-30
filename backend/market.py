@@ -42,8 +42,8 @@ def calculate_market_statistics(vehicles):
     prices = [car["price"] for car in vehicles]
 
     return {
-        "count": len(prices),
-        "average_price": round(sum(prices) / len(prices), 2),
-        "minimum_price": min(prices),
-        "maximum_price": max(prices)
+            "count": len(prices),
+            "average_price": round(sum(prices) / len(prices), 2),
+            "minimum_price": min(prices),
+            "maximum_price": max(prices)
     }

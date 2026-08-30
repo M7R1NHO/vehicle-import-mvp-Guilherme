@@ -6,7 +6,7 @@ def calculate_opportunity_score(
     if market_average <= 0:
         return {
             "score": 0,
-            "classification": "Sem dados"
+            "classification": "No Data"
         }
 
     # Diferença entre o custo e o preço médio espanhol
@@ -41,17 +41,14 @@ def calculate_opportunity_score(
     else:
         confidence_score = 0
 
-    # Quanto mais abaixo do mercado, melhor
-    price_position = (
-        (market_average - import_cost)
-        / market_average
-    ) * 100
+    # Margem absoluta em euros - sinal independente da percentagem acima
+    absolute_margin = market_average - import_cost
 
-    if price_position >= 20:
+    if absolute_margin >= 8000:
         position_score = 15
-    elif price_position >= 10:
+    elif absolute_margin >= 4000:
         position_score = 10
-    elif price_position > 0:
+    elif absolute_margin > 0:
         position_score = 5
     else:
         position_score = 0
@@ -60,13 +57,13 @@ def calculate_opportunity_score(
 
     # Classificação
     if score >= 70:
-        classification = "Excelente oportunidade"
+        classification = "Excellent Opportunity"
     elif score >= 50:
-        classification = "Boa oportunidade"
+        classification = "Good Opportunity"
     elif score >= 30:
-        classification = "Oportunidade moderada"
+        classification = "Moderate Opportunity"
     else:
-        classification = "Baixa atratividade"
+        classification = "Low Attractiveness"
 
     return {
         "score": min(score, 100),

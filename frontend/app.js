@@ -168,9 +168,7 @@ if (costValues.some(value => value < 0 || Number.isNaN(value))) {
         const data = await response.json();
 
 
-        // =========================
-        // RESULTADO
-        // =========================
+        // Resultado
 
         document.getElementById("score").textContent =
             data.opportunity.score;
@@ -192,9 +190,7 @@ if (costValues.some(value => value < 0 || Number.isNaN(value))) {
             ? `${data.opportunity.margin_percentage}%`
             : "N/A";
 
-        // =========================
-        // COST BREAKDOWN
-        // =========================
+        // Cost Breakdown
 
         document.getElementById("breakdown-purchase").textContent =
             formatCurrency(vehicle.purchase_price);
@@ -236,9 +232,7 @@ if (costValues.some(value => value < 0 || Number.isNaN(value))) {
             formatCurrency(data.import.total_cost);
 
 
-        // =========================
-        // MERCADO
-        // =========================
+        // Mercado
 
         document.getElementById("comparable-count").textContent =
             data.market.comparable_count;
@@ -250,9 +244,7 @@ if (costValues.some(value => value < 0 || Number.isNaN(value))) {
             formatCurrency(data.market.maximum_price);
 
 
-        // =========================
-        // COMPARÁVEIS
-        // =========================
+        // Comparaveis 
 
         const comparablesContainer =
             document.getElementById("comparables");
@@ -293,8 +285,8 @@ if (costValues.some(value => value < 0 || Number.isNaN(value))) {
         console.error(error);
 
         alert(
-            "Não foi possível analisar o veículo. " +
-            "Verifica se o servidor FastAPI está funcionando."
+            "It was not possible to analyze the vehicle." +
+            "Please check if the FastAPI server is running."
         );
     }
 }
@@ -433,7 +425,7 @@ async function resetHistory() {
 
         alert("Analysis history has been cleared.");
 
-    } catch (error) {
+        } catch (error) {
 
         console.error(error);
 
