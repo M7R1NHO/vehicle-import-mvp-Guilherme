@@ -1,0 +1,296 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f4f6f8;
+    color: #1f2933;
+    padding: 30px;
+}
+
+header {
+    max-width: 1100px;
+    margin: 0 auto 30px;
+}
+
+header h1 {
+    font-size: 32px;
+    margin-bottom: 5px;
+}
+
+header p {
+    color: #667085;
+    font-size: 15px;
+}
+
+main {
+    max-width: 1100px;
+    margin: auto;
+}
+
+.card {
+    background: white;
+    border-radius: 12px;
+    padding: 25px;
+    margin-bottom: 20px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+.card h2 {
+    font-size: 20px;
+    margin-bottom: 20px;
+}
+
+.form-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+}
+
+label {
+    display: block;
+    font-size: 13px;
+    font-weight: bold;
+    margin-bottom: 7px;
+    color: #475467;
+}
+
+input {
+    width: 100%;
+    padding: 11px 12px;
+    border: 1px solid #aaacaf;
+    border-radius: 7px;
+    font-size: 14px;
+    outline: none;
+}
+
+input:focus {
+    border-color: #667085;
+}
+
+button {
+    margin-top: 25px;
+    width: 100%;
+    padding: 13px;
+    border: none;
+    border-radius: 7px;
+    background: #1f2937;
+    color: white;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #111827;
+}
+
+.score {
+    font-size: 52px;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.score small {
+    font-size: 22px;
+    color: #667085;
+}
+
+#classification {
+    font-size: 20px;
+    margin-bottom: 25px;
+}
+
+.results-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+}
+
+.results-grid div,
+.market-summary div {
+    background: #f8fafc;
+    border-radius: 8px;
+    padding: 19px;
+}
+
+.results-grid span,
+.market-summary span {
+    display: block;
+    color: #667085;
+    font-size: 13px;
+    margin-bottom: 10px;
+}
+
+.results-grid strong,
+.market-summary strong {
+    font-size: 19px;
+}
+
+.market-summary {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.comparable {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr 1fr;
+    align-items: center;
+    gap: 15px;
+    padding: 15px 0;
+    border-bottom: 1px solid #eaecf0;
+}
+
+.comparable:last-child {
+    border-bottom: none;
+}
+
+.comparable span {
+    color: #667085;
+    font-size: 14px;
+}
+
+.hidden {
+    display: none;
+}
+
+.market-description {
+    color: #666;
+    margin-top: -8px;
+    margin-bottom: 24px;
+}
+
+.market-summary {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.market-summary > div {
+    padding: 15px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.market-summary span {
+    display: block;
+    color: #666;
+    margin-bottom: 6px;
+}
+
+.market-summary strong {
+    font-size: 1.2em;
+}
+
+#comparables {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.comparable {
+    display: grid;
+    grid-template-columns: 2fr 0.7fr 1fr 1fr;
+    align-items: center;
+    gap: 15px;
+
+    padding: 16px 18px;
+
+    border: 1px solid #ddd;
+    border-radius: 10px;
+
+    background: #fafafa;
+}
+
+.comparable span {
+    color: #666;
+}
+
+.comparable strong:last-child {
+    text-align: right;
+    font-size: 1.05em;
+}
+
+@media (max-width: 700px) {
+
+    body {
+        padding: 17px;
+    }
+
+    .form-grid,
+    .results-grid,
+    .market-summary {
+        grid-template-columns: 1fr;
+    }
+
+    .comparable {
+        grid-template-columns: 1fr;
+        gap: 5px;
+    }
+
+    .cost-section {
+    margin-top: 35px;
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    }
+
+    .cost-section h3 {
+    margin-top: 35px;
+    margin-bottom: 20px;
+    }
+    
+}
+
+#history-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-top: 20px;
+}
+
+.history-item {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr 1fr 0.7fr;
+    align-items: center;
+    gap: 20px;
+
+    padding: 16px;
+
+    border: 1px solid #ddd;
+    border-radius: 10px;
+
+    background: #fafafa;
+}
+
+.history-item span {
+    display: block;
+    color: #666;
+    font-size: 0.9em;
+    margin-bottom: 5px;
+}
+
+.history-item strong {
+    display: block;
+}
+
+.history-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.reset-history {
+    padding: 10px 16px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}

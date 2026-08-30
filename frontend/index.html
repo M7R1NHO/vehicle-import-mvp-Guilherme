@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>MADCars - Import Opportunity Analysis</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>MADCars</h1>
+        <p>Vehicle Import Opportunity Analysis</p>
+    </header>
+
+    <main>
+
+        <section class="card">
+
+            <h2>Vehicle</h2>
+
+            <div class="form-grid">
+
+                <div>
+                    <label>Brand</label>
+                    <input id="brand" value="Porsche">
+                </div>
+
+                <div>
+                    <label>Model</label>
+                    <input id="model" value="Macan S">
+                </div>
+
+                <div>
+                    <label>Year</label>
+                    <input id="year" type="number" value="2022" min="1900" max="2030">
+                </div>
+
+                <div>
+                    <label>Mileage</label>
+                    <input id="mileage" type="number" value="45000" min="0">
+                </div>
+
+                <div>
+                    <label>Fuel</label>
+                    <input id="fuel" value="Gasolina">
+                </div>
+
+                <div>
+                    <label>Transmission</label>
+                    <input id="transmission" value="Automática">
+                </div>
+
+                <div>
+                    <label>Purchase Price (€)</label>
+                    <input id="purchase_price" type="number" value="34500" min="0">
+                </div>
+
+                <div>
+                    <label>Origin Country</label>
+                    <input id="origin_country" value="Alemanha">
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <section class="card">
+
+    <h2>Import Costs</h2>
+
+    <!-- AQUISIÇÃO -->
+    <div class="cost-section">
+        <h3>Acquisition</h3>
+
+        <div class="form-grid">
+
+            <div>
+                <label>Auction Country Fee (€)</label>
+                <input id="auction_country_fee" type="number" value="485" min="0">
+            </div>
+
+            <div>
+                <label>Auction Fee (€)</label>
+                <input id="auction_fee" type="number" value="430" min="0">
+            </div>
+
+            <div>
+                <label>Paper Invoice (€)</label>
+                <input id="paper_invoice" type="number" value="40" min="0">
+            </div>
+
+            <div>
+                <label>Document Copy (€)</label>
+                <input id="document_copy" type="number" value="50" min="0">
+            </div>
+
+        </div>
+    </div>
+
+
+    <!-- TRANSPORTE -->
+    <div class="cost-section">
+        <h3>Transport</h3>
+
+        <div class="form-grid">
+
+            <div>
+                <label>Transport (€)</label>
+                <input id="transport" type="number" value="826" min="0">
+            </div>
+
+            <div>
+                <label>Optimum Service (€)</label>
+                <input id="optimum_service" type="number" value="140" min="0">
+            </div>
+
+        </div>
+    </div>
+
+
+    <!-- LEGALIZAÇÃO / ESPANHA -->
+    <div class="cost-section">
+        <h3>🇪🇸 Legalization / Spain</h3>
+
+        <div class="form-grid">
+
+            <div>
+                <label>Reduced Certificate (€)</label>
+                <input id="reduced_certificate" type="number" value="60" min="0">
+            </div>
+
+            <div>
+                <label>ITV (€)</label>
+                <input id="itv" type="number" value="141.32" min="0">
+            </div>
+
+            <div>
+                <label>Registration Tax (€)</label>
+                <input id="registration_tax" type="number" value="3051.28" min="0">
+            </div>
+
+            <div>
+                <label>Agency (€)</label>
+                <input id="agency" type="number" value="21.72" min="0">
+            </div>
+
+            <div>
+                <label>Registration (€)</label>
+                <input id="registration" type="number" value="0" min="0">
+            </div>
+
+            <div>
+                <label>College Registration Fee (€)</label>
+                <input id="college_registration_fee" type="number" value="0" min="0">
+            </div>
+
+            <div>
+                <label>IVTM Management (€)</label>
+                <input id="ivtm_management" type="number" value="0" min="0">
+            </div>
+
+            <div>
+                <label>Courier Service (€)</label>
+                <input id="courier_service" type="number" value="0" min="0">
+            </div>
+
+            <div>
+                <label>Registration Tax Exemption (€)</label>
+                <input id="registration_tax_exemption" type="number" value="0" min="0">
+            </div>
+
+            <div>
+                <label>Traffic Registration Fee (€)</label>
+                <input id="traffic_registration_fee" type="number" value="0" min="0">
+            </div>
+
+            <div>
+                <label>IVTM (€)</label>
+                <input id="ivtm" type="number" value="0" min="0">
+            </div>
+
+            <div>
+                <label>Washing (€)</label>
+                <input id="washing" type="number" value="0" min="0">
+            </div>
+
+        </div>
+    </div>
+
+
+    <!-- IVA / VENDA / GARANTIA -->
+    <div class="cost-section">
+        <h3>VAT / Sale / Warranty</h3>
+
+        <div class="form-grid">
+
+            <div>
+                <label>Supported VAT (€)</label>
+                <input id="supported_vat" type="number" value="64" min="0">
+            </div>
+
+            <div>
+                <label>Sale Price Without VAT (€)</label>
+                <input id="sale_price_without_vat" type="number" value="37500" min="0">
+            </div>
+
+            <div>
+                <label>Customer Warranty (€)</label>
+                <input id="customer_warranty" type="number" value="1500" min="0">
+            </div>
+
+            <div>
+                <label>Warranty Cost (€)</label>
+                <input id="warranty_cost" type="number" value="700" min="0">
+            </div>
+
+        </div>
+    </div>
+
+
+    <button onclick="analyzeOpportunity()">
+        Analyze Opportunity
+    </button>
+
+</section>
+
+
+        <section id="result" class="card hidden">
+
+            <h2>Opportunity Result</h2>
+
+            <div class="score">
+                <span id="score">--</span>
+                <small>/ 100</small>
+            </div>
+
+            <h3 id="classification">---</h3>
+
+            <div class="results-grid">
+
+                <div>
+                    <span>Import Cost</span>
+                    <strong id="import-cost">€0</strong>
+                </div>
+
+                <div>
+                    <span>Spanish Market</span>
+                    <strong id="market-average">€0</strong>
+                </div>
+
+                <div>
+                    <span>Potential Margin</span>
+                    <strong id="margin">€0</strong>
+                </div>
+
+                <div>
+                    <span>Margin %</span>
+                    <strong id="margin-percentage">0%</strong>
+                </div>
+
+            </div>
+
+            <div id="cost-breakdown" class="cost-breakdown">
+
+    <h3>Cost Breakdown</h3>
+
+    <div class="breakdown-row">
+        <span>Vehicle Purchase</span>
+        <strong id="breakdown-purchase">€0.00</strong>
+    </div>
+
+    <div class="breakdown-row">
+        <span>Auction & Documentation</span>
+        <strong id="breakdown-auction">€0.00</strong>
+    </div>
+
+    <div class="breakdown-row">
+        <span>Transport</span>
+        <strong id="breakdown-transport">€0.00</strong>
+    </div>
+
+    <div class="breakdown-row">
+        <span>Legalization / Spain</span>
+        <strong id="breakdown-spain">€0.00</strong>
+    </div>
+
+    <div class="breakdown-row">
+        <span>Supported VAT</span>
+        <strong id="breakdown-vat">€0.00</strong>
+    </div>
+
+    <div class="breakdown-row total">
+        <span>Total Import Cost</span>
+        <strong id="breakdown-total">€0.00</strong>
+        </div>
+
+        </div>
+
+        </section>
+
+
+        <section id="market" class="card hidden">
+
+    <h2>Spanish Market</h2>
+
+    <p class="market-description">
+        Comparable vehicles currently available in the Spanish market.
+    </p>
+
+    <div class="market-summary">
+
+        <div>
+            <span>Comparables</span>
+            <strong id="comparable-count">0</strong>
+        </div>
+
+        <div>
+            <span>Minimum</span>
+            <strong id="market-min">€0</strong>
+        </div>
+
+        <div>
+            <span>Maximum</span>
+            <strong id="market-max">€0</strong>
+        </div>
+
+    </div>
+
+    <div id="comparables"></div>
+
+    </section>
+
+    </main>
+
+    <section id="history" class="card">
+
+    <div class="history-header">
+        <h2>Analysis History</h2>
+
+        <button
+            type="button"
+            class="reset-history"
+            onclick="resetHistory()"
+        >
+            Reset History
+        </button>
+    </div>
+
+    <div id="history-list">
+        <p>Loading analyses...</p>
+    </div>
+
+</section>
+
+    <script src="app.js"></script>
+
+</body>
+</html>

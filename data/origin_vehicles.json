@@ -1,0 +1,34 @@
+[
+    {
+        "id": 1,
+        "brand": "Porsche",
+        "model": "Macan S",
+        "version": "S",
+        "year": 2022,
+        "mileage": 45000,
+        "fuel": "Gasolina",
+        "transmission": "Automática",
+        "engine": "2.9",
+        "power": 380,
+        "co2": 218,
+        "purchase_price": 34500,
+        "currency": "EUR",
+        "origin_country": "Alemanha"
+    },
+    {
+        "id": 2,
+        "brand": "BMW",
+        "model": "X3 M40i",
+        "version": "M40i",
+        "year": 2022,
+        "mileage": 42000,
+        "fuel": "Gasolina",
+        "transmission": "Automática",
+        "engine": "3.0",
+        "power": 360,
+        "co2": 219,
+        "purchase_price": 32500,
+        "currency": "EUR",
+        "origin_country": "Alemanha"
+    }
+]

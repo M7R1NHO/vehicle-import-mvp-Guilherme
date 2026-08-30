@@ -1,0 +1,57 @@
+[
+    {
+        "id": 1,
+        "brand": "Porsche",
+        "model": "Macan S",
+        "year": 2022,
+        "mileage": 48000,
+        "fuel": "Gasolina",
+        "transmission": "Automática",
+        "power": 380,
+        "price": 47500
+    },
+    {
+        "id": 2,
+        "brand": "Porsche",
+        "model": "Macan S",
+        "year": 2022,
+        "mileage": 52000,
+        "fuel": "Gasolina",
+        "transmission": "Automática",
+        "power": 380,
+        "price": 46900
+    },
+    {
+        "id": 3,
+        "brand": "Porsche",
+        "model": "Macan S",
+        "year": 2021,
+        "mileage": 61000,
+        "fuel": "Gasolina",
+        "transmission": "Automática",
+        "power": 380,
+        "price": 44900
+    },
+    {
+        "id": 4,
+        "brand": "Porsche",
+        "model": "Macan",
+        "year": 2022,
+        "mileage": 43000,
+        "fuel": "Gasolina",
+        "transmission": "Automática",
+        "power": 265,
+        "price": 43500
+    },
+    {
+        "id": 5,
+        "brand": "BMW",
+        "model": "X3 M40i",
+        "year": 2022,
+        "mileage": 47000,
+        "fuel": "Gasolina",
+        "transmission": "Automática",
+        "power": 360,
+        "price": 45800
+    }
+]
